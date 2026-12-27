@@ -66,11 +66,14 @@ h1 .line b { display: block; height: .84em; line-height: .84em; font-weight: inh
 .btn.solid:hover { color: var(--k); }
 .btn:hover::before { transform: none; }
 
-.portrait { position: relative; overflow: hidden; background: var(--k); min-height: 420px; }
-.frame, .frame img { position: absolute; inset: 0; width: 100%; height: 100%; }
-.frame { animation: drift 16s ease-in-out infinite alternate; transform-origin: 55% 30%; }
+.portrait { position: relative; overflow: hidden; background: var(--k); min-height: 420px; container-type: size; }
+/* The face is 57.5% of the way across the photo. The frame runs a little wider than the box, and the
+   photo is offset inside it, so the face lands in the middle of the box at every window size. */
+.frame { position: absolute; inset: 0 0 0 -17.65cqw; }
+.frame img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.frame { animation: drift 16s ease-in-out infinite alternate; transform-origin: 57.5% 30%; }
 @keyframes drift { to { transform: scale(1.06); } }
-.frame img { object-fit: cover; object-position: 50% 20%; }
+.frame img { object-fit: cover; object-position: calc(67.65cqw - .575 * max(117.65cqw, 80cqh)) 10%; }
 .js .frame .base { animation: appear .1s 1.9s both; }
 @keyframes appear { from { opacity: 0; } }
 .strip { clip-path: inset(0 var(--r) 0 var(--l)); }
