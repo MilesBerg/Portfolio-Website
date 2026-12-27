@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="8 -40 48 116">
+  <!-- The dot on the "i" of the seizmo wordmark: a red play icon, yanked up
+       by one of Seizmo's arms (his spring arm and gold pincer, as in mascot.js).
+       Sits over a dotless "ı"; see .wm-claw in app.css for placement. -->
+  <defs>
+    <linearGradient id="st" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f4eee6" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#f4eee6" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="tr" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff3d57" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#ff3d57" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="9" y="52" width="4.5" height="22" rx="2.25" fill="url(#st)"/>
+  <rect x="50.5" y="52" width="4.5" height="22" rx="2.25" fill="url(#st)"/>
+  <rect x="26" y="44" width="12" height="30" rx="6" fill="url(#tr)"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M24.5 12H39.5 M24.1 2H39.9 M23.7 -8H40.3 M23.3 -18H40.7 M22.9 -28H41.1 M22.5 -38H41.5" stroke="#ADA397" stroke-width="5.5"/>
+    <path d="M25.25 12H31.25 M24.89 2H31.21 M24.53 -8H31.17 M24.17 -18H31.13 M23.81 -28H31.09 M23.45 -38H31.05" stroke="#F4EEE6" stroke-width="2.4" opacity="0.8"/>
+    <path d="M27.5 29.5L40 36L27.5 42.5Z" fill="#ff3d57" stroke="#ff3d57" stroke-width="3"/>
+    <g transform="translate(32 18) rotate(90) scale(0.9)">
+      <g transform="rotate(5)"><path d="M3.2 -2.4A17 17 0 0 1 34.4 -9" stroke="#FFC83A" stroke-width="12"/><path d="M8 -11.5A17 17 0 0 1 24 -16.4" stroke="#FFFFFF" stroke-width="3" opacity="0.5"/></g>
+      <g transform="scale(1 -1) rotate(5)"><path d="M3.2 -2.4A17 17 0 0 1 34.4 -9" stroke="#FFC83A" stroke-width="12"/><path d="M8 -11.5A17 17 0 0 1 24 -16.4" stroke="#FFFFFF" stroke-width="3" opacity="0.5"/></g>
+      <circle cx="1" cy="0" r="7.5" fill="#E9A413" stroke="none"/>
+    </g>
+  </g>
+</svg>
